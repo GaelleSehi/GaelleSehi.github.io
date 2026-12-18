@@ -72,3 +72,19 @@ b{font-weight:600;color:var(--ink)}
 .badge{display:inline-block;font-size:.75rem;font-weight:600;background:#f6e3d8;color:var(--terra);padding:1px 8px;border-radius:999px;margin-left:4px}
 .site-footer span{line-height:1.6}
 @media (max-width:600px){.fig-row{grid-template-columns:1fr}}
+/* v4: roots + mapmaker */
+:root{--terra:#d9690a;--orange:#f77f00}
+.hero{position:relative;overflow:hidden;background:#1f4d3a url('/assets/contours.svg') center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:rgba(31,77,58,.55)}
+.hero .wrap{position:relative}
+.hero .portrait{border-color:var(--orange)}
+.flag{display:flex;width:54px;height:4px;margin:0 0 12px}
+.flag span{flex:1}
+.flag span:nth-child(1){background:var(--orange)}
+.flag span:nth-child(2){background:#fff}
+.flag span:nth-child(3){background:#3aa655}
+.hello{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:1.25rem;color:#ffd7a8;margin:0 0 2px}
+h2{border-bottom-color:var(--orange)}
+.cv time{color:var(--terra)}
+.site-nav a.active{border-bottom-color:var(--orange)}
+a:hover{color:var(--terra)}
